@@ -1,0 +1,66 @@
+category	name	path	description
+block	Hero Sections	components/block/hero/*	Add important messaging, product photos, and call-to-actions to the top of your website.
+block	Feature Sections	components/block/feature/*	Highlight the most important features of your product or service.
+block	CTA Sections	components/block/cta/*	Encourage your visitors to take action and sign up for your product or service.
+block	Pricing Sections	components/block/pricing/*	Explain your pricing model to potential customers.
+block	Heading Sections	components/block/heading/*	Clearly convey to visitors what the page is about.
+block	Newsletter Sections	components/block/newsletter/*	Turn your visitors into email subscribers.
+block	Blog Sections	components/block/blog/*	Promote interesting content from your company blog or content universe throughout your website.
+block	Contact Sections	components/block/contact/*	Let visitors and potential leads get in touch with you.
+block	Logo Clouds	components/block/logoCloud/*	Build trust and highlight prominent customers and partners.
+block	FAQs	components/block/faqs/*	share answers to common questions that visitors might have after browsing your website.
+block	Footers	components/block/footer/*	Include useful information at the bottom of each page, like a sitemap to help users navigate your site, links to your social media profiles, or a newsletter sign up form.
+block	Headers	components/block/header/*	Add a mobile-friendly, responsive top navigation bar to your website.
+block	Banners	components/block/banner/*	Add important information and call-to-actions to your website, such as announcements, cookie banners, and privacy notices.
+block	AppPageHeadings	components/block/appPageHeading/*	Add things like page titles, buttons, profile pictures, and useful information to the top of the page.
+block	Navbars	components/block/navbar/*	Help users get around your application with responsive navigation bars featuring search bars, menus, and quick action buttons.
+block	Progress Bars	components/block/progressBar/*	Visually represent progress and indicate next steps in your interface.
+shadcn/ui	Accordion	components/ui/accordion	A vertically stacked set of interactive headings that each reveal a section of content.
+shadcn/ui	Alert	components/ui/alert	Displays a callout for user attention.
+shadcn/ui	Alert Dialog	components/ui/alert-dialog	A modal dialog that interrupts the user with important content and expects a response.
+shadcn/ui	Aspect Ratio	components/ui/aspect-ratio	Displays content within a desired ratio.
+shadcn/ui	Avatar	components/ui/avatar	An image element with a fallback for representing the user.
+shadcn/ui	Badge	components/ui/badge	Displays a badge or a component that looks like a badge.
+shadcn/ui	Breadcrumb	components/ui/breadcrumb	Displays the path to the current resource using a hierarchy of links.
+shadcn/ui	Button	components/ui/button	Displays a button or a component that looks like a button.
+shadcn/ui	Calendar	components/ui/calendar	A date field component that allows users to enter and edit date.
+shadcn/ui	Card	components/ui/card	Displays a card with header, content, and footer.
+shadcn/ui	Carousel	components/ui/carousel	A carousel with motion and swipe built using Embla.
+shadcn/ui	Chart	components/ui/chart	Beautiful charts. Built using Recharts. Copy and paste into your apps.
+shadcn/ui	Checkbox	components/ui/checkbox	A control that allows the user to toggle between checked and not checked.
+shadcn/ui	Collapsible	components/ui/collapsible	An interactive component which expands/collapses a panel.
+shadcn/ui	Combobox	components/ui/combobox	Autocomplete input and command palette with a list of suggestions.
+shadcn/ui	Command	components/ui/command	Fast, composable, unstyled command menu for React.
+shadcn/ui	Context Menu	components/ui/context-menu	Displays a menu to the user — such as a set of actions or functions — triggered by a button.
+shadcn/ui	Data Table	components/ui/table	Powerful table and datagrids built using TanStack Table.
+shadcn/ui	Date Picker	components/ui/date-picker	A date picker component with range and presets.
+shadcn/ui	Dialog	components/ui/dialog	A window overlaid on either the primary window or another dialog window, rendering the content underneath inert.
+shadcn/ui	Drawer	components/ui/drawer	A drawer component for React.
+shadcn/ui	Dropdown Menu	components/ui/dropdown-menu	Displays a menu to the user — such as a set of actions or functions — triggered by a button.
+shadcn/ui	React Hook Form	components/ui/form	Building forms with React Hook Form and Zod.
+shadcn/ui	Hover Card	components/ui/hover-card	For sighted users to preview content available behind a link.
+shadcn/ui	Input	components/ui/input	Displays a form input field or a component that looks like an input field.
+shadcn/ui	Input OTP	components/ui/input-otp	Accessible one-time password component with copy paste functionality.
+shadcn/ui	Label	components/ui/label	Renders an accessible label associated with controls.
+shadcn/ui	Menubar	components/ui/menubar	A visually persistent menu common in desktop applications that provides quick access to a consistent set of commands.
+shadcn/ui	Navigation Menu	components/ui/navigation-menu	A collection of links for navigating websites.
+shadcn/ui	Pagination	components/ui/pagination	Pagination with page navigation, next and previous links.
+shadcn/ui	Popover	components/ui/popover	Displays rich content in a portal, triggered by a button.
+shadcn/ui	Progress	components/ui/progress	Displays an indicator showing the completion progress of a task, typically displayed as a progress bar.
+shadcn/ui	Radio Group	components/ui/radio-group	A set of checkable buttons—known as radio buttons—where no more than one of the buttons can be checked at a time.
+shadcn/ui	Resizable	components/ui/resizable	Accessible resizable panel groups and layouts with keyboard support.
+shadcn/ui	Scroll-area	components/ui/scroll-area	Augments native scroll functionality for custom, cross-browser styling.
+shadcn/ui	Select	components/ui/select	Displays a list of options for the user to pick from—triggered by a button.
+shadcn/ui	Separator	components/ui/separator	Visually or semantically separates content.
+shadcn/ui	Sheet	components/ui/sheet	Extends the Dialog component to display content that complements the main content of the screen.
+shadcn/ui	Sidebar	components/ui/sidebar	A composable, themeable and customizable sidebar component.
+shadcn/ui	Skeleton	components/ui/sidebar	Use to show a placeholder while content is loading.
+shadcn/ui	Slider	components/ui/slider	An input where the user selects a value from within a given range.
+shadcn/ui	Sonner	components/ui/sonner	An opinionated toast component for React.
+shadcn/ui	Switch	components/ui/switch	A control that allows the user to toggle between checked and not checked.
+shadcn/ui	Table	components/ui/table	A responsive table component.
+shadcn/ui	Tabs	components/ui/tabs	A set of layered sections of content—known as tab panels—that are displayed one at a time.
+shadcn/ui	Textarea	components/ui/textarea	Displays a form textarea or a component that looks like a textarea.
+shadcn/ui	Toggle	components/ui/toggle	A two-state button that can be either on or off.
+shadcn/ui	Toggle Group	components/ui/toggle-group	A set of two-state buttons that can be toggled on or off.
+shadcn/ui	Tooltip	components/ui/tooltip	A popup that displays information related to an element when the element receives keyboard focus or the mouse hovers over it.

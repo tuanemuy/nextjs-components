@@ -1,0 +1,235 @@
+"use client";
+
+import { useState } from "react";
+
+import Link from "next/link";
+import { Dialog, DialogPanel } from "@headlessui/react";
+import { XMarkIcon } from "@heroicons/react/24/outline";
+
+type LinkItem = {
+  label: string;
+  href: string;
+};
+
+export type Props = React.ComponentProps<"div"> & {
+  leading?: React.ReactNode;
+  mainHeading: string;
+  subHeading: string;
+  images: string[];
+  mainLink?: LinkItem;
+  subLink?: LinkItem;
+  announcement?: LinkItem;
+  navigations?: LinkItem[];
+  trailing?: React.ReactNode;
+  align?: "left" | "center";
+  backgroundImage?: string;
+};
+
+export function HeroWithImageTiles({
+  leading,
+  trailing,
+  mainHeading,
+  subHeading,
+  images,
+  mainLink,
+  subLink,
+  announcement,
+  navigations,
+  align = "center",
+  backgroundImage,
+  className = "",
+  ...props
+}: Props) {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  return (
+    <div
+      className={`relative bg-background overflow-hidden ${className} ${backgroundImage && "dark"}`}
+      {...props}
+    >
+      <div className="text-white">
+        <header className="absolute inset-x-0 top-0 z-50">
+          <nav
+            aria-label="Global"
+            className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8"
+          >
+            <div className="flex lg:flex-1">{leading}</div>
+            <div className="flex lg:hidden">
+              <button
+                type="button"
+                onClick={() => setMobileMenuOpen(true)}
+                className="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-muted-foreground"
+              >
+                <span className="sr-only">Open main menu</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth="1.5"
+                  stroke="currentColor"
+                  aria-hidden={true}
+                  data-slot="icon"
+                  className="w-6"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div className="hidden lg:flex lg:gap-x-12">
+              {navigations?.map((item) => (
+                <Link
+                  key={item.label}
+                  href={item.href}
+                  className="text-sm/6 font-semibold text-foreground"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+            <div className="hidden lg:flex lg:flex-1 lg:justify-end">
+              {trailing}
+            </div>
+          </nav>
+          <Dialog
+            open={mobileMenuOpen}
+            onClose={setMobileMenuOpen}
+            className="lg:hidden"
+          >
+            <div className="fixed inset-0 z-50" />
+            <DialogPanel className="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-background p-6 sm:max-w-sm sm:ring-1 sm:ring-sidebar-border">
+              <div className="flex items-center justify-between">
+                {leading}
+                <button
+                  type="button"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="-m-2.5 rounded-md p-2.5 text-muted-foreground"
+                >
+                  <span className="sr-only">Close menu</span>
+                  <XMarkIcon aria-hidden="true" className="size-6" />
+                </button>
+              </div>
+              <div className="mt-6 flow-root">
+                <div className="-my-6 divide-y divide-border">
+                  <div className="space-y-2 py-6">
+                    {navigations?.map((item) => (
+                      <Link
+                        key={item.label}
+                        href={item.href}
+                        className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-foreground hover:bg-muted"
+                      >
+                        {item.label}
+                      </Link>
+                    ))}
+                  </div>
+                  <div className="py-6">{trailing}</div>
+                </div>
+              </div>
+            </DialogPanel>
+          </Dialog>
+        </header>
+        <main>
+          <div className="relative isolate">
+            <div
+              aria-hidden={true}
+              className="absolute top-0 right-0 left-1/2 -z-10 -ml-24 transform overflow-hidden blur-3xl lg:ml-24 xl:ml-48"
+            >
+              <div
+                className="aspect-[801/1036] w-[50.0625rem] bg-gradient-to-r from-primary-foreground to-primary opacity-30"
+                style={{
+                  clipPath:
+                    "polygon(63.1% 29.5%,100% 17.1%,76.6% 3%,48.4% 0%,44.6% 4.7%,54.5% 25.3%,59.8% 49%,55.2% 57.8%,44.4% 57.2%,27.8% 47.9%,35.1% 81.5%,0% 97.7%,39.2% 100%,35.2% 81.4%,97.2% 52.8%,63.1% 29.5%\n                        )",
+                }}
+              />
+            </div>
+            <div className="overflow-hidden">
+              <div className="mx-auto max-w-7xl px-6 pt-36 pb-32 sm:pt-60 lg:px-8 lg:pt-32">
+                <div className="mx-auto max-w-2xl gap-x-14 lg:mx-0 lg:flex lg:max-w-none lg:items-center">
+                  <div className="relative w-full lg:max-w-144 lg:shrink-0 xl:max-w-2xl">
+                    <h1
+                      className="text-5xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-7xl"
+                      dangerouslySetInnerHTML={{ __html: mainHeading }}
+                    />
+                    <p
+                      className="mt-8 text-lg font-medium text-pretty text-muted-foreground sm:max-w-112 sm:text-xl lg:max-w-none"
+                      dangerouslySetInnerHTML={{ __html: subHeading }}
+                    />
+                    <div className="mt-10 flex items-center gap-x-6">
+                      {mainLink && (
+                        <Link
+                          href={mainLink.href}
+                          className="rounded-md bg-primary px-3.5 py-2.5 text-sm font-semibold text-primary-foreground shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                        >
+                          {mainLink.label}
+                        </Link>
+                      )}
+                      {subLink && (
+                        <Link
+                          href={subLink.href}
+                          className="text-sm/6 font-semibold text-foreground"
+                        >
+                          {subLink.label}
+                        </Link>
+                      )}
+                    </div>
+                  </div>
+                  <div className="mt-14 flex justify-end gap-8 sm:-mt-44 sm:justify-start sm:pl-20 lg:mt-0 lg:pl-0">
+                    <div className="ml-auto w-44 flex-none space-y-8 pt-32 sm:ml-0 sm:pt-80 lg:order-9999 lg:pt-36 xl:order-0 xl:pt-80">
+                      <div className="relative">
+                        <img
+                          alt=""
+                          src={images[0]}
+                          className="aspect-[2/3] w-full rounded-xl bg-foreground object-cover shadow-[0 10px 15px -3px var(--tw-shadow-color, #0000001a), 0 4px 6px -4px var(--tw-shadow-color, #0000001a)]"
+                        />
+                        <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-border ring-inset" />
+                      </div>
+                    </div>
+                    <div className="mr-auto w-44 flex-none space-y-8 sm:mr-0 sm:pt-52 lg:pt-36">
+                      <div className="relative">
+                        <img
+                          alt=""
+                          src={images[1]}
+                          className="aspect-[2/3] w-full rounded-xl bg-foreground object-cover shadow-[0 10px 15px -3px var(--tw-shadow-color, #0000001a), 0 4px 6px -4px var(--tw-shadow-color, #0000001a)]"
+                        />
+                        <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-border ring-inset" />
+                      </div>
+                      <div className="relative">
+                        <img
+                          alt=""
+                          src={images[2]}
+                          className="aspect-[2/3] w-full rounded-xl bg-foreground object-cover shadow-[0 10px 15px -3px var(--tw-shadow-color, #0000001a), 0 4px 6px -4px var(--tw-shadow-color, #0000001a)]"
+                        />
+                        <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-border ring-inset" />
+                      </div>
+                    </div>
+                    <div className="w-44 flex-none space-y-8 pt-32 sm:pt-0">
+                      <div className="relative">
+                        <img
+                          alt=""
+                          src={images[3]}
+                          className="aspect-[2/3] w-full rounded-xl bg-foreground object-cover shadow-[0 10px 15px -3px var(--tw-shadow-color, #0000001a), 0 4px 6px -4px var(--tw-shadow-color, #0000001a)]"
+                        />
+                        <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-border ring-inset" />
+                      </div>
+                      <div className="relative">
+                        <img
+                          alt=""
+                          src={images[4]}
+                          className="aspect-[2/3] w-full rounded-xl bg-foreground object-cover shadow-[0 10px 15px -3px var(--tw-shadow-color, #0000001a), 0 4px 6px -4px var(--tw-shadow-color, #0000001a)]"
+                        />
+                        <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-border ring-inset" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  );
+}
