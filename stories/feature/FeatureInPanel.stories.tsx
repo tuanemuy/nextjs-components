@@ -47,3 +47,15 @@ export default meta;
 type Story = StoryObj<typeof FeatureInPanel>;
 
 export const Default: Story = {};
+
+export const Reverse: Story = {
+  args: {
+    reverse: true,
+  },
+};
+
+export const ReverseColor: Story = {
+  args: {
+    color: "reverse",
+  },
+};

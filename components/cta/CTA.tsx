@@ -28,7 +28,7 @@ export function CTA({
   return (
     <div className={`relative isolate overflow-hidden ${className}`} {...props}>
       <h2
-        className={`${align === "center" && "mx-auto text-center"} max-w-2xl text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-5xl`}
+        className={`${align === "center" && "mx-auto text-center"} max-w-3xl text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-5xl`}
         dangerouslySetInnerHTML={{ __html: heading }}
       />
       <p

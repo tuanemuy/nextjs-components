@@ -36,7 +36,7 @@ export function BlogWithPhoto({
 }: Props) {
   return (
     <div className={className} {...props}>
-      <div className="mx-auto flex max-w-2xl flex-col items-end justify-between gap-16 lg:mx-0 lg:max-w-none lg:flex-row">
+      <div className="mx-auto flex max-w-3xl flex-col items-end justify-between gap-16 lg:mx-0 lg:max-w-none lg:flex-row">
         <div className="w-full lg:max-w-lg lg:flex-auto">
           <h2
             className="text-3xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-4xl"
@@ -49,7 +49,7 @@ export function BlogWithPhoto({
             className="mt-16 aspect-6/5 w-full rounded-2xl bg-muted object-cover lg:aspect-auto lg:h-138"
           />
         </div>
-        <div className="w-full lg:max-w-144 lg:flex-auto">
+        <div className="w-full lg:max-w-none lg:flex-auto">
           <ul className="-my-8">
             {posts.map((post) => (
               <li key={post.id} className="py-8 border-b">

@@ -30,7 +30,7 @@ export function ContactSplitWithImage({
       </div>
       <div className="pt-16 pb-24 sm:pt-24 sm:pb-32 lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:pt-32">
         <div className="px-6 lg:px-8">
-          <div className="mx-auto max-w-144 lg:mx-0 lg:max-w-lg">
+          <div className="mx-auto max-w-144 lg:mx-0 lg:max-w-none">
             <h2
               className="text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-5xl"
               dangerouslySetInnerHTML={{ __html: heading }}

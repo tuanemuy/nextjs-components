@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Dialog, DialogPanel } from "@headlessui/react";
 import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
+import { cn } from "@/lib/utils";
 
 type Props = React.ComponentProps<"header"> & {
   icon: {
@@ -16,8 +17,10 @@ type Props = React.ComponentProps<"header"> & {
     href: string;
   }[];
   trailing: React.ReactNode;
-  color: "default" | "primary";
-  align: "left" | "center" | "right";
+  color?: "default" | "primary";
+  align?: "left" | "center" | "right";
+  fixed?: boolean;
+  border?: "shadow" | "solid" | "none";
 };
 
 export function Header({
@@ -26,6 +29,8 @@ export function Header({
   trailing,
   color = "default",
   align = "center",
+  fixed = false,
+  border = "shadow",
   className,
   ...props
 }: Props) {
@@ -33,7 +38,14 @@ export function Header({
 
   return (
     <header
-      className={`bg-background ${color === "primary" && "bg-primary"} ${className}`}
+      className={cn(
+        color === "default" && "bg-background",
+        color === "primary" && "bg-primary",
+        fixed && "fixed top-0 left-0 w-full z-50",
+        border === "shadow" && "shadow-md",
+        border === "solid" && "border-b border-border",
+        className,
+      )}
       {...props}
     >
       <nav
@@ -178,4 +190,8 @@ export function Header({
       </Dialog>
     </header>
   );
+}
+
+export function HeaderMargin() {
+  return <div aria-hidden className="h-[70px] md:h-[80px]" />; // Adjust height as needed
 }

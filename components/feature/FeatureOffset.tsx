@@ -31,15 +31,16 @@ export function FeatureOffset({
 }: Props) {
   return (
     <div className={className} {...props}>
-      <div className="mx-auto grid max-w-2xl grid-cols-1 gap-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-5">
+      <div className="mx-auto grid max-w-3xl grid-cols-1 gap-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-5">
         <div className="col-span-2">
           <h2
             className="text-base font-semibold break-keep wrap-anywhere text-primary"
             dangerouslySetInnerHTML={{ __html: heading }}
           />
-          <p className="mt-2 text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-5xl">
-            {catchphrase}
-          </p>
+          <p
+            className="mt-2 text-4xl font-semibold tracking-tight text-pretty text-foreground break-keep wrap-anywhere sm:text-5xl"
+            dangerouslySetInnerHTML={{ __html: catchphrase }}
+          />
           <p className="mt-6 text-lg/8 text-muted-foreground">{overview}</p>
         </div>
         <dl className="col-span-3 grid grid-cols-1 gap-x-8 gap-y-16 sm:grid-cols-2">

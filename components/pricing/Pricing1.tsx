@@ -39,12 +39,12 @@ export function Pricing1({
           dangerouslySetInnerHTML={{ __html: heading }}
         />
         <p
-          className={`${align === "center" && "mx-auto"} mt-6 max-w-2xl text-lg font-medium text-pretty text-muted-foreground sm:text-xl`}
+          className={`${align === "center" && "mx-auto"} mt-6 max-w-3xl text-lg font-medium text-pretty text-muted-foreground sm:text-xl`}
         >
           {description}
         </p>
       </div>
-      <div className="mx-auto mt-16 max-w-2xl rounded-3xl ring-1 ring-border sm:mt-20 lg:mx-0 lg:flex lg:max-w-none">
+      <div className="mx-auto mt-16 max-w-3xl rounded-3xl ring-1 ring-border sm:mt-20 lg:mx-0 lg:flex lg:max-w-none">
         <div className="p-8 sm:p-10 lg:flex-[auto]">
           <h3 className="text-3xl font-semibold tracking-tight text-foreground">
             {pricing.name}

@@ -24,7 +24,7 @@ export function FAQsGrid({
           dangerouslySetInnerHTML={{ __html: heading }}
         />
         <p
-          className={`${align === "center" && "mx-auto"} mt-6 max-w-2xl text-base text-muted-foreground`}
+          className={`${align === "center" && "mx-auto"} mt-6 max-w-3xl text-base text-muted-foreground`}
         >
           {description}
         </p>

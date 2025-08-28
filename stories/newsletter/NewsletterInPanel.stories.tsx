@@ -31,3 +31,9 @@ export const LeftAligned: Story = {
     align: "left",
   },
 };
+
+export const Reverse: Story = {
+  args: {
+    color: "reverse",
+  },
+};

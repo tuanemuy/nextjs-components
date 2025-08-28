@@ -2,7 +2,7 @@ type Props = React.ComponentProps<"div"> & {
   main: string;
   sub?: string;
   overview: string;
-  align: "left" | "center" | "right";
+  align?: "left" | "center" | "right";
 };
 
 export function Heading({
@@ -16,7 +16,7 @@ export function Heading({
   return (
     <div className={className} {...props}>
       <div
-        className={`mx-auto max-w-2xl ${align === "left" && "lg:mx-0"} ${align === "center" && "text-center"} ${align === "right" && "lg:mr-0 text-right"}`}
+        className={`mx-auto max-w-3xl ${align === "left" && "lg:mx-0"} ${align === "center" && "text-center"} ${align === "right" && "lg:mr-0 text-right"}`}
       >
         {sub && <p className="text-base font-semibold text-primary">{sub}</p>}
         <h2

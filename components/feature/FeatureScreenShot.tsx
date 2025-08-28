@@ -12,7 +12,7 @@ export function FeatureScreenShot({
   return (
     <div className={`overflow-hidden ${className}`} {...props}>
       <p
-        className="max-w-2xl text-5xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-6xl sm:text-balance"
+        className="max-w-3xl text-5xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-6xl sm:text-balance"
         dangerouslySetInnerHTML={{ __html: catchphrase }}
       />
       <div className="relative mt-16 aspect-[2432/1442] h-144 sm:h-auto sm:w-[calc(var(--container-7xl)]">

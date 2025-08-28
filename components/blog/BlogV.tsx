@@ -30,10 +30,8 @@ export function BlogV({
 }: Props) {
   return (
     <div className={className} {...props}>
-      <div className="mx-auto max-w-2xl">
-        <div
-          className={`${align === "center" ? "mx-auto text-center" : "mr-auth"} max-w-2xl`}
-        >
+      <div className="mx-auto max-w-3xl">
+        <div className={align === "center" ? "mx-auto text-center" : "mr-auth"}>
           <h2
             className="text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-5xl"
             dangerouslySetInnerHTML={{ __html: heading }}
@@ -44,7 +42,7 @@ export function BlogV({
           {posts.map((post) => (
             <article
               key={post.id}
-              className="flex max-w-144 flex-col items-start justify-between"
+              className="flex max-w-none flex-col items-start justify-between"
             >
               <div className="flex items-center gap-x-4 text-xs">
                 <time

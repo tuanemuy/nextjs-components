@@ -47,7 +47,7 @@ export function Pricing4WithToggle({
           dangerouslySetInnerHTML={{ __html: catchphrase }}
         />
       </div>
-      <p className="mt-6 mx-auto max-w-2xl text-center text-lg font-medium text-pretty text-muted-foreground sm:text-xl">
+      <p className="mt-6 mx-auto max-w-3xl text-center text-lg font-medium text-pretty text-muted-foreground sm:text-xl">
         {description}
       </p>
       <div className="mt-16 flex justify-center">
@@ -86,7 +86,7 @@ export function Pricing4WithToggle({
           </div>
         </fieldset>
       </div>
-      <div className="isolate mx-auto mt-10 grid max-w-112 grid-cols-1 gap-8 md:max-w-2xl md:grid-cols-2 lg:max-w-4xl xl:mx-0 xl:max-w-none xl:grid-cols-4">
+      <div className="isolate mx-auto mt-10 grid max-w-112 grid-cols-1 gap-8 md:max-w-3xl md:grid-cols-2 lg:max-w-4xl xl:mx-0 xl:max-w-none xl:grid-cols-4">
         {tiers[frequency].map((tier) => (
           <div
             key={tier.id}

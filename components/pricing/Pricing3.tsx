@@ -38,7 +38,7 @@ export function Pricing3({
           dangerouslySetInnerHTML={{ __html: catchphrase }}
         />
       </div>
-      <p className="mx-auto mt-6 max-w-2xl text-center text-lg font-medium text-pretty text-muted-foreground sm:text-xl">
+      <p className="mx-auto mt-6 max-w-3xl text-center text-lg font-medium text-pretty text-muted-foreground sm:text-xl">
         {description}
       </p>
       <div className="isolate mx-auto mt-16 grid max-w-112 grid-cols-1 gap-y-8 sm:mt-20 lg:mx-0 lg:max-w-none lg:grid-cols-3">

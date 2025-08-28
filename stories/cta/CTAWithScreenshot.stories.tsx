@@ -30,3 +30,9 @@ export default meta;
 type Story = StoryObj<typeof CTAWithScreenshot>;
 
 export const Default: Story = {};
+
+export const Reverse: Story = {
+  args: {
+    color: "reverse",
+  },
+};

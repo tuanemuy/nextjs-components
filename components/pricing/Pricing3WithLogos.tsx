@@ -43,14 +43,14 @@ export function Pricing3WithLogos({
           dangerouslySetInnerHTML={{ __html: heading }}
         />
         <p
-          className={`mt-6 max-w-2xl text-lg font-medium text-pretty text-muted-foreground ${align === "center" && "mx-auto"} sm:text-xl`}
+          className={`mt-6 max-w-3xl text-lg font-medium text-pretty text-muted-foreground ${align === "center" && "mx-auto"} sm:text-xl`}
         >
           {description}
         </p>
       </div>
       <div className="relative pt-16 sm:pt-24">
         <div className="dark absolute inset-x-0 top-48 bottom-0 bg-[radial-gradient(circle,var(--foreground),var(--secondary),var(--background)_70%)] lg:bg-[radial-gradient(circle_at_50%_150%,var(--foreground),var(--secondary),var(--background)_70%)]" />
-        <div className="relative mx-auto max-w-2xl px-6 lg:max-w-7xl lg:px-8">
+        <div className="relative mx-auto max-w-3xl px-6 lg:max-w-7xl lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-3">
             {tiers.map((tier) => (
               <div

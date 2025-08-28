@@ -9,8 +9,8 @@ type Props = React.ComponentProps<"div"> & {
     placeholder?: string;
     onSubmit: React.FormEventHandler<HTMLFormElement>;
   };
-  color: "default" | "primary";
-  align: "left" | "center";
+  color: "card" | "reverse";
+  align?: "left" | "center";
 };
 
 export function NewsletterInPanel({
@@ -18,14 +18,20 @@ export function NewsletterInPanel({
   description,
   note,
   form,
-  color = "default",
+  color = "card",
   align = "center",
   className,
   ...props
 }: Props) {
   return (
-    <div className={className} {...props}>
-      <div className="dark relative isolate overflow-hidden text-foreground bg-background px-6 py-24 shadow-2xl sm:rounded-3xl sm:px-24 xl:py-32">
+    <div className={cn(className, color === "reverse" && "dark")} {...props}>
+      <div
+        className={cn(
+          "relative isolate overflow-hidden text-foreground px-6 py-24 shadow-2xl sm:rounded-3xl sm:px-24 xl:py-32",
+          color === "card" && "bg-card border",
+          color === "reverse" && "bg-background",
+        )}
+      >
         <h2
           className={cn(
             align === "center" && "mx-auto text-center",
@@ -63,7 +69,7 @@ export function NewsletterInPanel({
           />
           <button
             type="submit"
-            className="flex-none rounded-md bg-foreground px-3.5 py-2.5 text-sm font-semibold text-primary-foreground shadow-sm hover:bg-foreground/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:text-primary"
+            className="flex-none rounded-md bg-primary px-3.5 py-2.5 text-sm font-semibold text-primary-foreground shadow-sm hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:text-primary"
           >
             {form.label}
           </button>
