@@ -48,3 +48,9 @@ export default meta;
 type Story = StoryObj<typeof FeatureWithScreenShotPanel>;
 
 export const Default: Story = {};
+
+export const Reverse: Story = {
+  args: {
+    reverse: true,
+  },
+};

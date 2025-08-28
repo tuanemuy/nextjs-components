@@ -21,7 +21,7 @@ export function ContactSplit({
     <div className={className} {...props}>
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="relative px-6 pt-24 pb-20 sm:pt-32 lg:static lg:px-8 lg:py-48">
-          <div className="mx-auto max-w-144 lg:mx-0 lg:max-w-lg">
+          <div className="mx-auto max-w-144 lg:mx-0 lg:max-w-none">
             <div className="absolute inset-y-0 left-0 -z-10 w-full overflow-hidden bg-muted lg:w-1/2" />
             <h2
               className="text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-5xl"

@@ -47,7 +47,7 @@ export function Pricing3WithToggle({
           dangerouslySetInnerHTML={{ __html: catchphrase }}
         />
       </div>
-      <p className="mx-auto mt-6 max-w-2xl text-center text-lg font-medium text-pretty text-muted-foreground sm:text-xl">
+      <p className="mx-auto mt-6 max-w-3xl text-center text-lg font-medium text-pretty text-muted-foreground sm:text-xl">
         {description}
       </p>
       <div className="mt-16 flex justify-center">

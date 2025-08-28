@@ -24,12 +24,9 @@ export function CTAOnBrand({
   ...props
 }: Props) {
   return (
-    <div
-      className={`relative isolate bg-primary overflow-hidden ${className}`}
-      {...props}
-    >
+    <div className={`relative isolate bg-primary ${className}`} {...props}>
       <h2
-        className={`${align === "center" && "mx-auto text-center"} max-w-2xl text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-primary-foreground sm:text-5xl`}
+        className={`${align === "center" && "mx-auto text-center"} max-w-3xl text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-primary-foreground sm:text-5xl`}
         dangerouslySetInnerHTML={{ __html: heading }}
       />
       <p

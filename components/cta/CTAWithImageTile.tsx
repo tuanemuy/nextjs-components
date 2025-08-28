@@ -21,9 +21,9 @@ export function CTAWithImageTile({
   ...props
 }: Props) {
   return (
-    <div className={`overflow-hidden ${className}`} {...props}>
+    <div className={className} {...props}>
       <div className="lg:flex">
-        <div className="mx-auto grid max-w-2xl grid-cols-1 gap-x-12 gap-y-16 lg:mx-0 lg:max-w-none lg:min-w-full lg:flex-none lg:gap-y-8">
+        <div className="mx-auto grid max-w-3xl grid-cols-1 gap-x-12 gap-y-16 lg:mx-0 lg:max-w-none lg:min-w-full lg:flex-none lg:gap-y-8">
           <div className="lg:col-end-1 lg:w-full lg:max-w-lg lg:pb-8">
             <h2
               className="text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-5xl"

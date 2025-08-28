@@ -36,22 +36,23 @@ export function Feature({
   return (
     <div className={className} {...props}>
       <div
-        className={`${align === "center" ? "mx-auto" : "mr-auto"} max-w-2xl ${align === "center" && "sm:text-center"}`}
+        className={`${align === "center" ? "mx-auto" : "mr-auto"} max-w-3xl ${align === "center" && "sm:text-center"}`}
       >
         <h2
           className="text-base font-semibold break-keep wrap-anywhere text-primary"
           dangerouslySetInnerHTML={{ __html: heading }}
         />
-        <p className="mt-2 text-4xl font-semibold tracking-tight text-pretty text-foreground sm:text-5xl">
-          {catchphrase}
-        </p>
+        <p
+          className="mt-2 text-4xl font-semibold tracking-tight text-pretty text-foreground break-keep wrap-anywhere sm:text-5xl"
+          dangerouslySetInnerHTML={{ __html: catchphrase }}
+        />
         <p className="mt-6 text-lg text-muted-foreground">{overview}</p>
       </div>
       {screenShot && (
         <div className="relative overflow-hidden pt-16">
           <img
             alt="App screenshot"
-            src="https://tailwindcss.com/plus-assets/img/component-images/project-app-screenshot.png"
+            src={screenShot}
             width="2432"
             height="1442"
             className="mb-[-12%] rounded-xl shadow-2xl ring-1 ring-[oklab(100%_0_5.96046e-8/.1)]"
@@ -63,7 +64,7 @@ export function Feature({
       )}
       <div className="mt-16 sm:mt-20 md:mt-24">
         <dl
-          className={`mx-auto grid max-w-2xl grid-cols-1 gap-x-6 gap-y-10 text-base text-muted-foreground sm:grid-cols-2 lg:mx-0 lg:max-w-none ${columns === 3 && "lg:grid-cols-3"} lg:gap-x-8 lg:gap-y-16`}
+          className={`mx-auto grid max-w-3xl grid-cols-1 gap-x-6 gap-y-10 text-base text-muted-foreground sm:grid-cols-2 lg:mx-0 lg:max-w-none ${columns === 3 && "lg:grid-cols-3"} lg:gap-x-8 lg:gap-y-16`}
         >
           {features.map((feature) => (
             <div
@@ -89,11 +90,13 @@ export function Feature({
                     />
                   </div>
                 )}
-                {feature.name}
+                <span className={iconSize === "md" ? "text-lg" : "text-xl"}>
+                  {feature.name}
+                </span>
               </dt>
               {inlinedFeature && " "}
               <dd
-                className={`${inlinedFeature && "inline"} ${iconSize === "md" && "mt-4"}`}
+                className={`${inlinedFeature && "inline"} ${iconSize === "md" ? "mt-4" : "mt-2"}`}
               >
                 <p>{feature.description}</p>
                 {feature.link && (

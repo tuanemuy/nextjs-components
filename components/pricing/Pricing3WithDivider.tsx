@@ -38,7 +38,7 @@ export function Pricing3WithDivider({
           dangerouslySetInnerHTML={{ __html: catchphrase }}
         />
       </div>
-      <p className="mx-auto mt-6 max-w-2xl text-lg font-medium text-pretty text-muted-foreground sm:text-center sm:text-xl">
+      <p className="mx-auto mt-6 max-w-3xl text-lg font-medium text-pretty text-muted-foreground sm:text-center sm:text-xl">
         {description}
       </p>
       <div className="mt-20 flow-root">

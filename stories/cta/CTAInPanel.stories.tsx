@@ -28,3 +28,9 @@ export default meta;
 type Story = StoryObj<typeof CTAInPanel>;
 
 export const Default: Story = {};
+
+export const Reverse: Story = {
+  args: {
+    color: "reverse",
+  },
+};

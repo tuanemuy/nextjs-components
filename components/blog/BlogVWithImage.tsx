@@ -31,9 +31,9 @@ export function BlogVWithImage({
 }: Props) {
   return (
     <div className={className} {...props}>
-      <div className="mx-auto max-w-2xl lg:max-w-4xl">
+      <div className="mx-auto max-w-3xl lg:max-w-4xl">
         <div
-          className={`${align === "center" ? "mx-auto text-center" : "mr-auth"} max-w-2xl`}
+          className={`${align === "center" ? "mx-auto text-center" : "mr-auth"} max-w-3xl`}
         >
           <h2
             className="text-4xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-5xl"

@@ -49,7 +49,7 @@ export function HeroWithAngledImage({
     >
       <header className="absolute inset-x-0 top-0 z-50">
         <div className="mx-auto max-w-7xl">
-          <div className="px-6 pt-6 lg:max-w-2xl lg:pr-0 lg:pl-8">
+          <div className="px-6 pt-6 lg:max-w-3xl lg:pr-0 lg:pl-8">
             <nav
               aria-label="Global"
               className="flex items-center justify-between lg:justify-start"
@@ -131,17 +131,17 @@ export function HeroWithAngledImage({
       </header>
       <div className="relative">
         <div className="mx-auto max-w-7xl">
-          <div className="relative z-10 pt-14 lg:w-full lg:max-w-2xl">
+          <div className="relative z-10 pt-14 lg:w-full lg:max-w-3xl">
             <svg
               viewBox="0 0 100 100"
               preserveAspectRatio="none"
               aria-hidden={true}
-              className="absolute inset-y-0 right-8 hidden h-full w-80 translate-x-1/2 transform fill-(--color-background) lg:block"
+              className="absolute inset-y-0 right-8 hidden h-full w-114 translate-x-1/2 transform fill-(--color-background) lg:block"
             >
               <polygon points="0,0 90,0 50,100 0,100" />
             </svg>
             <div className="relative px-6 py-32 sm:py-40 lg:px-8 lg:py-56 lg:pr-0">
-              <div className="mx-auto max-w-2xl lg:mx-0 lg:max-w-144">
+              <div className="mx-auto max-w-3xl lg:mx-0 lg:max-w-2xl">
                 {announcement && (
                   <div className="hidden sm:mb-10 sm:flex">
                     <div className="relative rounded-full px-3 py-1 text-sm text-muted-foreground border">

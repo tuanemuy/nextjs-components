@@ -48,7 +48,7 @@ export function Pricing2WithExtra({
           />
         </div>
         <div className="relative mt-6">
-          <p className="mx-auto max-w-2xl text-lg font-medium text-pretty text-muted-foreground sm:text-xl">
+          <p className="mx-auto max-w-3xl text-lg font-medium text-pretty text-muted-foreground sm:text-xl">
             {description}
           </p>
           <div className="absolute -top-10 left-1/2 -z-10 size-256 -translate-x-1/2 sm:-top-12 md:-top-20 lg:-top-12 xl:top-0 bg-[radial-gradient(closest-side,var(--color-secondary),var(--color-primary),transparent)] [mask:radial-gradient(closest-side,var(--color-background),transparent)]" />

@@ -31,7 +31,7 @@ export function BlogWithFeatured({
     <div className={className} {...props}>
       <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:gap-y-16 lg:grid-cols-2">
         {posts[0] && (
-          <article className="mx-auto w-full max-w-2xl lg:mx-0 lg:max-w-lg">
+          <article className="mx-auto w-full max-w-3xl lg:mx-0 lg:max-w-none">
             <time
               dateTime={posts[0].date.toISOString()}
               className="block text-sm text-muted-foreground"
@@ -79,7 +79,7 @@ export function BlogWithFeatured({
             </div>
           </article>
         )}
-        <div className="mx-auto w-full max-w-2xl pt-12 sm:pt-16 lg:mx-0 lg:max-w-none lg:pt-0">
+        <div className="mx-auto w-full max-w-3xl pt-12 sm:pt-16 lg:mx-0 lg:max-w-none lg:pt-0">
           <div className="-my-12 border-t lg:border-t-0">
             {posts.slice(1).map((post) => (
               <article key={post.id} className="py-12 not-first:border-t">

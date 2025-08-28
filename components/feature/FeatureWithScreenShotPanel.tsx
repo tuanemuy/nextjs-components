@@ -1,3 +1,5 @@
+import { cn } from "@/lib/utils";
+
 type Props = React.ComponentProps<"div"> & {
   heading?: string;
   catchphrase: string;
@@ -8,6 +10,7 @@ type Props = React.ComponentProps<"div"> & {
     icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
   }[];
   screenShot: string;
+  reverse?: boolean;
 };
 
 export function FeatureWithScreenShotPanel({
@@ -16,14 +19,20 @@ export function FeatureWithScreenShotPanel({
   overview,
   features,
   screenShot,
+  reverse,
   className,
   ...props
 }: Props) {
   return (
     <div className={`overflow-hidden ${className}`} {...props}>
       <div className="grid grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:grid-cols-2 lg:items-start">
-        <div className="px-6 lg:px-0 lg:pt-4 lg:pr-4">
-          <div className="mx-auto max-w-2xl lg:mx-0 lg:max-w-lg">
+        <div
+          className={cn(
+            "px-6 lg:px-0 lg:pt-4",
+            !reverse ? "lg:pr-4" : "lg:pl-4",
+          )}
+        >
+          <div className="mx-auto max-w-3xl lg:mx-0 lg:max-w-none">
             {heading && (
               <h2
                 className="text-base font-semibold text-primary"
@@ -51,13 +60,18 @@ export function FeatureWithScreenShotPanel({
             </dl>
           </div>
         </div>
-        <div className="sm:px-6 lg:px-0">
-          <div className="relative isolate overflow-hidden bg-primary px-6 pt-8 sm:mx-auto sm:max-w-2xl sm:rounded-3xl sm:pt-16 sm:pr-0 sm:pl-16 lg:mx-0 lg:max-w-none">
+        <div
+          className={cn(
+            "sm:px-6 lg:px-0",
+            !reverse ? "order-first" : "order-last",
+          )}
+        >
+          <div className="relative isolate overflow-hidden bg-primary px-6 pt-8 sm:mx-auto sm:max-w-3xl sm:rounded-3xl sm:pt-16 sm:pr-0 sm:pl-16 lg:mx-0 lg:max-w-none">
             <div
               aria-hidden={true}
               className="absolute -inset-y-px -left-3 -z-10 w-full origin-[0_100%] transform -skew-x-30 bg-secondary opacity-20 ring-1 ring-white ring-inset"
             />
-            <div className="mx-auto max-w-2xl sm:mx-0 sm:max-w-none">
+            <div className="mx-auto max-w-3xl sm:mx-0 sm:max-w-none">
               <img
                 alt="Product screenshot"
                 src={screenShot}

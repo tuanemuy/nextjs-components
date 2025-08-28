@@ -79,3 +79,9 @@ export const RightAligned: Story = {
     align: "right",
   },
 };
+
+export const Border: Story = {
+  args: {
+    border: "solid",
+  },
+};

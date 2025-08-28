@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { cn } from "@/lib/utils";
 
 type Props = React.ComponentProps<"div"> & {
   heading: string;
@@ -12,6 +13,7 @@ type Props = React.ComponentProps<"div"> & {
     href: string;
   };
   screenshot: string;
+  color?: "card" | "reverse";
 };
 
 export function CTAWithScreenshot({
@@ -20,12 +22,19 @@ export function CTAWithScreenshot({
   mainLink,
   subLink,
   screenshot,
-  className = "",
+  color = "card",
+  className,
   ...props
 }: Props) {
   return (
-    <div className={className} {...props}>
-      <div className="relative isolate overflow-hidden bg-card px-6 pt-16 shadow-2xl sm:rounded-3xl sm:px-16 md:pt-24 lg:flex lg:gap-x-20 lg:px-24 lg:pt-0">
+    <div className={cn(className, color === "reverse" && "dark")} {...props}>
+      <div
+        className={cn(
+          "relative isolate overflow-hidden px-6 pt-16 shadow-2xl sm:rounded-3xl sm:px-16 md:pt-24 lg:flex lg:gap-x-20 lg:px-24 lg:pt-0",
+          color === "card" && "bg-card border",
+          color === "reverse" && "bg-background",
+        )}
+      >
         <div className="absolute top-1/2 left-1/2 -z-10 size-256 -translate-y-1/2 sm:left-full sm:-ml-80 lg:left-1/2 lg:ml-0 lg:-translate-x-1/2 lg:translate-y-0 bg-[radial-gradient(closest-side,var(--color-secondary),var(--color-primary),transparent)] [mask:radial-gradient(closest-side,white,transparent)]" />
         <div className="mx-auto max-w-md text-center lg:mx-0 lg:flex-auto lg:py-32 lg:text-left">
           <h2

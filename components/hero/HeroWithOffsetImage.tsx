@@ -129,15 +129,15 @@ export function HeroWithOffsetImage({
       <div className="relative isolate overflow-hidden bg-gradient-to-r from-primary/30 pt-14">
         <div
           aria-hidden={true}
-          className="absolute inset-y-0 right-1/2 -z-10 -mr-96 w-[200%] origin-[100%_0] transform -skew-x-30 text-primary-foreground shadow-md ring-1 ring-[oklch(96.2% .018 272.314)] bg-background sm:-mr-80 lg:-mr-96"
+          className="absolute inset-y-0 right-1/2 -z-10 -mr-96 w-[200%] origin-[100%_0] transform -skew-x-30 text-primary-foreground shadow-md bg-background sm:-mr-80 lg:-mr-96"
         />
         <div className="mx-auto max-w-7xl px-6 py-32 sm:py-40 lg:px-8">
-          <div className="mx-auto max-w-2xl lg:mx-0 lg:grid lg:max-w-none lg:grid-cols-2 lg:gap-x-16 lg:gap-y-8 xl:grid-cols-1 xl:grid-rows-1 xl:gap-x-8">
+          <div className="mx-auto max-w-3xl lg:mx-0 lg:grid lg:max-w-none lg:grid-cols-2 lg:gap-x-16 lg:gap-y-8">
             <h1
-              className="max-w-2xl text-5xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-7xl lg:col-span-2 xl:col-auto"
+              className="max-w-3xl text-5xl font-semibold tracking-tight break-keep wrap-anywhere text-foreground sm:text-7xl lg:col-span-2"
               dangerouslySetInnerHTML={{ __html: mainHeading }}
             />
-            <div className="mt-6 max-w-144 lg:mt-0 xl:col-end-1 xl:row-start-1">
+            <div className="mt-6 max-w-144 lg:mt-0">
               <p
                 className="text-lg font-medium text-pretty text-muted-foreground sm:text-xl"
                 dangerouslySetInnerHTML={{ __html: subHeading }}
@@ -164,7 +164,7 @@ export function HeroWithOffsetImage({
             <img
               alt=""
               src={image}
-              className="mt-10 aspect-[6/5] w-full max-w-lg rounded-2xl object-cover sm:mt-16 lg:mt-0 lg:max-w-none xl:row-span-2 xl:row-end-2 xl:mt-36"
+              className="mt-10 aspect-[6/5] w-full max-w-lg rounded-2xl object-cover sm:mt-16 lg:mt-0 lg:max-w-none"
             />
           </div>
         </div>
